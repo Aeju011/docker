@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Online Shopping Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Guddu Online store</h1>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container hero">
+    <section class="hero-left">
+      <h2>Find your next adventure</h2>
+      <p>Affordable clothes, personalised itineraries, and 24/7 support — we make online effortless.</p>
+      <a class="btn" href="about.html">Explore Packages</a>
+    </section>
+    <aside class="hero-right">
+      <div class="card">
+        <h3>Summer Special offer</h3>
+        <p>7 clothes at Rs 599 .</p>
+      </div>
+      <div class="card">
+        <h3>City Break</h3>
+        <p>One Week discount 15%.</p>
+      </div>
+    </aside>
+  </main>
+
+  <section class="container features">
+    <div class="feature">
+      <h4>Trusted Brand</h4>
+      <p>Local products to show you quality products.</p>
+    </div>
+    <div class="feature">
+      <h4>Flexible Plans</h4>
+      <p>Change clothes with one use.</p>
+    </div>
+    <div class="feature">
+      <h4>Secure Payment</h4>
+      <p>Multiple payment options and secure checkout.</p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Guddu Online Store — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
